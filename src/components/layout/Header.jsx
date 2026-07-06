@@ -29,7 +29,7 @@ export default function Header({ onMenuClick }) {
   ];
 
   return (
-    <header className="h-16 bg-glass/80 backdrop-blur-xl border-b border-white/5 px-6 flex items-center justify-between sticky top-0 z-30 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.3)]">
+    <header className="h-16 shrink-0 bg-slate-900/80 backdrop-blur-xl border-b border-white/5 px-6 flex items-center justify-between sticky top-0 z-30 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.3)]">
       
       {/* Left section: Hamburger & Breadcrumbs */}
       <div className="flex items-center gap-4">
@@ -94,7 +94,7 @@ export default function Header({ onMenuClick }) {
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                   exit={{ opacity: 0, y: 10, scale: 0.95 }}
                   transition={{ duration: 0.15 }}
-                  className="absolute right-0 mt-2.5 w-[calc(100vw-2rem)] sm:w-80 bg-glass/95 backdrop-blur-xl border border-white/10 rounded-xl shadow-2xl p-4 z-50 text-left hologram-border"
+                  className="absolute right-0 mt-2.5 w-[calc(100vw-2rem)] sm:w-80 bg-slate-900/95 backdrop-blur-xl border border-white/10 rounded-xl shadow-2xl p-4 z-50 text-left hologram-border"
                 >
                   <h4 className="text-xs font-bold uppercase tracking-wider text-primary border-b border-white/5 pb-2 mb-3 flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-primary animate-ping" />
