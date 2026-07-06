@@ -29,7 +29,7 @@ export default function LeftSidebar({ isOpen, setIsOpen }) {
       {/* Sidebar Container */}
       <aside
         className={cn(
-          'fixed inset-y-0 left-0 z-40 w-64 bg-glass border-r border-white/5 flex flex-col transition-transform duration-300 md:translate-x-0 md:static md:h-screen',
+          'fixed inset-y-0 left-0 z-50 w-64 bg-glass border-r border-white/5 flex flex-col transition-transform duration-300 md:translate-x-0 md:static md:h-screen',
           isOpen ? 'translate-x-0' : '-translate-x-full'
         )}
       >
