@@ -1,0 +1,51 @@
+:root {
+  --background-hex: #050202; /* Rich red-black background */
+  --background: 5 2 2;
+  --foreground: 243 244 246; /* #f3f4f6 */
+  
+  --card-bg: 13 8 8; /* Deeper card background with a subtle red-brown tint */
+  --card-border: 255 255 255;
+  
+  /* Primary/Accent colors */
+  --primary: 239 68 68; /* Red #ef4444 */
+  --primary-glow: rgba(239, 68, 68, 0.2);
+  
+  --secondary: 37 99 235; /* Royal Blue #2563eb */
+  --secondary-glow: rgba(37, 99, 235, 0.2);
+  
+  --accent: 139 92 246; /* Violet #8b5cf6 (Red/Blue blend) */
+  --accent-glow: rgba(139, 92, 246, 0.2);
+  
+  /* Holographic/Gradient tokens (Red to Blue blend) */
+  --glow-gradient: linear-gradient(135deg, rgb(239, 68, 68) 0%, rgb(37, 99, 235) 100%);
+  --glow-gradient-radial: radial-gradient(circle, rgba(239, 68, 68, 0.15) 0%, rgba(37, 99, 235, 0.15) 100%);
+  
+  --text-primary: 243 244 246;
+  --text-secondary: 156 163 175;
+  --text-muted: 107 114 128;
+}
+
+.light {
+  --background-hex: #fafafa;
+  --background: 250 250 250;
+  --foreground: 17 24 39;
+  
+  --card-bg: 255 255 255;
+  --card-border: 0 0 0;
+  
+  --primary: 13 148 136; /* Teal #0d9488 */
+  --primary-glow: rgba(13, 148, 136, 0.1);
+  
+  --secondary: 109 40 217; /* Violet #6d28d9 */
+  --secondary-glow: rgba(109, 40, 217, 0.1);
+  
+  --accent: 190 24 74; /* Rose #be184d */
+  --accent-glow: rgba(190, 24, 74, 0.1);
+  
+  --glow-gradient: linear-gradient(135deg, rgb(13, 148, 136) 0%, rgb(109, 40, 217) 100%);
+  --glow-gradient-radial: radial-gradient(circle, rgba(13, 148, 136, 0.1) 0%, rgba(109, 40, 217, 0.1) 100%);
+  
+  --text-primary: 17 24 39;
+  --text-secondary: 75 85 99;
+  --text-muted: 156 163 175;
+}

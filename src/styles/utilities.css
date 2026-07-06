@@ -1,0 +1,105 @@
+/* Glassmorphism card styles */
+.bg-glass {
+  background: rgba(var(--card-bg) / 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(var(--card-border) / 0.08);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.bg-glass-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bg-glass-hover:hover {
+  background: rgba(var(--card-bg) / 0.75);
+  border-color: rgba(var(--primary) / 0.3);
+  box-shadow: 0 10px 40px -10px rgba(var(--primary) / 0.2);
+  transform: translateY(-2px);
+}
+
+/* Text glow utilities */
+.text-glow-primary {
+  text-shadow: 0 0 10px rgba(var(--primary) / 0.5), 0 0 20px rgba(var(--primary) / 0.2);
+}
+
+.text-glow-secondary {
+  text-shadow: 0 0 10px rgba(var(--secondary) / 0.5), 0 0 20px rgba(var(--secondary) / 0.2);
+}
+
+/* Animated glow spots */
+.glow-spot-primary {
+  background: radial-gradient(circle, rgba(var(--primary) / 0.15) 0%, rgba(var(--primary) / 0) 70%);
+  filter: blur(60px);
+}
+
+.glow-spot-secondary {
+  background: radial-gradient(circle, rgba(var(--secondary) / 0.15) 0%, rgba(var(--secondary) / 0) 70%);
+  filter: blur(60px);
+}
+
+/* Background grid pattern */
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(var(--text-primary) / 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(var(--text-primary) / 0.03) 1px, transparent 1px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(var(--text-secondary) / 0.2);
+  border-radius: 9999px;
+  border: 2px solid rgb(var(--background));
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--primary));
+}
+
+/* Animated Grid Pattern */
+.bg-grid-animated {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(var(--primary) / 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(var(--primary) / 0.04) 1px, transparent 1px);
+  animation: grid-drift 25s linear infinite;
+}
+
+/* Holographic Hover Border */
+.hologram-border {
+  position: relative;
+}
+.hologram-border::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: linear-gradient(135deg, rgba(var(--primary) / 0.25), rgba(var(--secondary) / 0.25), transparent);
+  -webkit-mask: linear-gradient(#fff, #fff) content-box, linear-gradient(#fff, #fff);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.hologram-border:hover::before {
+  background: linear-gradient(135deg, rgba(var(--primary) / 0.8), rgba(var(--secondary) / 0.8), rgba(var(--accent) / 0.8));
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

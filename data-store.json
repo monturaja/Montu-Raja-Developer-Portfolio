@@ -1,0 +1,535 @@
+{
+  "projects": [
+    {
+      "id": "nextwealth-finance",
+      "title": "NextWealth - Smart Finance Management App",
+      "description": "A futuristic financial ecosystem with a premium glassmorphic UI, real-time portfolio tracking, and GSAP animations.",
+      "longDescription": "NextWealth is a futuristic wealth management platform featuring a high-end neural-nexus aesthetic. It offers secure multi-role dashboards (Admin/User), real-time portfolio and asset tracking, and cinematic micro-animations powered by GSAP. Built on Next.js with MongoDB for scalable data orchestration, it delivers professional-grade personal finance management.",
+      "category": "fullstack",
+      "tags": [
+        "Next.js",
+        "React",
+        "MongoDB",
+        "GSAP",
+        "CSS/Glassmorphic",
+        "Mongoose"
+      ],
+      "features": [
+        "Futuristic financial ecosystem with premium glassmorphic UI",
+        "Real-time portfolio and asset tracking",
+        "Secure multi-role dashboards (Admin/User)",
+        "Cinematic UI transitions and micro-animations via GSAP"
+      ],
+      "githubUrl": "https://github.com/monturaja/NextWealth-Smart-Finance-Management-App",
+      "liveUrl": "https://next-wealth-smart-finance-managemen.vercel.app",
+      "imageUrl": "/images/project1.png",
+      "featured": true
+    },
+    {
+      "id": "worksphere-hr",
+      "title": "WorkSphere - Smart Employee Management System",
+      "description": "A modern web application built with Next.js to streamline HR operations, payroll, leave handling, and attendance tracking.",
+      "longDescription": "WorkSphere is a comprehensive HR and employee management system designed to streamline day-to-day corporate operations. It provides automated attendance logging, leaves and payroll processing, department organization, and secure multi-role access. Built with Next.js, it ensures a highly responsive, secure, and clean administrative workflow.",
+      "category": "fullstack",
+      "tags": [
+        "Next.js",
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Tailwind CSS",
+        "JWT Auth"
+      ],
+      "features": [
+        "HR operations management including leave handling & department organization",
+        "Automated attendance tracking and payroll compilation",
+        "Scalable employee database and detailed roles management",
+        "Clean, modern, and highly responsive user interface"
+      ],
+      "githubUrl": "https://github.com/monturaja/WorkSphere-Smart-Employee-Management-System",
+      "liveUrl": "https://worksphere-smart-employee-managemen.vercel.app",
+      "imageUrl": "/images/project2.png",
+      "featured": true
+    },
+    {
+      "id": "academix-hub",
+      "title": "Academix Hub - Online Learning Platform",
+      "description": "A modern full-stack online learning platform built with Next.js, featuring course browsing, authentication, and user dashboards.",
+      "longDescription": "Academix Hub is an e-learning platform that delivers structured course directories, student onboarding, secure user authentication, and profile dashboards. Integrated APIs, MongoDB models, and reusable React components ensure scalability, robust data handling, and a smooth educational experience for both instructors and students.",
+      "category": "fullstack",
+      "tags": [
+        "Next.js",
+        "React",
+        "MongoDB",
+        "REST APIs",
+        "Authentication",
+        "Tailwind CSS"
+      ],
+      "features": [
+        "Structured course catalog browsing and filtering",
+        "Secure user authentication and personalized student dashboards",
+        "Contact management and inquiry forms integrated with backend APIs",
+        "Reusable, optimized modular components ensuring speed and scalability"
+      ],
+      "githubUrl": "https://github.com/monturaja/Academix-Hub-Online-Learning-Platform",
+      "liveUrl": "https://github.com/monturaja/Academix-Hub-Online-Learning-Platform",
+      "imageUrl": "/images/project3.png",
+      "featured": true
+    },
+    {
+      "id": "bookscape-gallery",
+      "title": "BookScape - Gallery Of Knowledge",
+      "description": "A professional MERN stack book management web application featuring seamless page routing and dynamic catalogs.",
+      "longDescription": "BookScape is a robust book management platform built on the MERN stack. It includes Home, Books, About, Contact, and Service pages with consistent branding. Leveraging react-router-dom for single-page application routing, it provides users with a dynamic interface to search, browse, and manage extensive catalogs of books.",
+      "category": "fullstack",
+      "tags": [
+        "React.js",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "React Router",
+        "CSS3"
+      ],
+      "features": [
+        "Professional book directory cataloging and searching",
+        "MERN stack integration with a robust database for book storage",
+        "Seamless page routing using react-router-dom",
+        "Interactive dynamic content display with consistent layout branding"
+      ],
+      "githubUrl": "https://github.com/monturaja/BookScape-Gallery-Of-Knowledge",
+      "liveUrl": "https://github.com/monturaja/BookScape-Gallery-Of-Knowledge",
+      "imageUrl": "/images/project4.png",
+      "featured": false
+    },
+    {
+      "id": "todopro-mern",
+      "title": "TodoPro - Modern MERN Todo Application",
+      "description": "A modern task management web app built with the MERN stack, offering a clean UI, dark mode, and full CRUD task organization.",
+      "longDescription": "TodoPro is a high-performance productivity planner that allows users to seamlessly add, update, delete, and organize tasks. Equipped with a beautiful UI, dark mode toggle, and full database persistence via MongoDB, it makes daily task tracking intuitive and fully responsive across devices.",
+      "category": "fullstack",
+      "tags": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Tailwind CSS",
+        "REST API"
+      ],
+      "features": [
+        "Full CRUD operations (create, read, update, delete) for task management",
+        "Dark mode toggling and customizable productivity layouts",
+        "Responsive mobile-first user interface using Tailwind CSS",
+        "Express and Node.js REST API backed by MongoDB persistence"
+      ],
+      "githubUrl": "https://github.com/monturaja/TodoPro-Modern-Mern-Todo-Application",
+      "liveUrl": "https://github.com/monturaja/TodoPro-Modern-Mern-Todo-Application",
+      "imageUrl": "/images/project5.png",
+      "featured": true
+    },
+    {
+      "id": "eliteescapes-travel",
+      "title": "EliteEscapes - Explore the World with Us",
+      "description": "A responsive travel web application developed with React and React Router, highlighting curated global destination guides.",
+      "longDescription": "EliteEscapes is an interactive travel application providing immersive exploration of global destinations, packages, and galleries. Built using React and structured with React Router for fluent navigation, it features clean modular styling, custom destination packages, and an engaging frontend following web design best practices.",
+      "category": "frontend",
+      "tags": [
+        "React.js",
+        "React Router",
+        "CSS Modules",
+        "Responsive Design",
+        "Travel UI"
+      ],
+      "features": [
+        "Engaging, content-rich landing pages for global travel destinations",
+        "Smooth single-page application navigation using React Router",
+        "Reusable and atomic design layouts for destinations, guides, and packages",
+        "Fully responsive image galleries and contact forms"
+      ],
+      "githubUrl": "https://github.com/monturaja/EliteEscapes-Explore-the-World-with-Us-",
+      "liveUrl": "https://github.com/monturaja/EliteEscapes-Explore-the-World-with-Us-",
+      "imageUrl": "/images/project6.png",
+      "featured": false
+    }
+  ],
+  "skills": [
+    {
+      "name": "HTML5",
+      "category": "frontend",
+      "level": 95,
+      "icon": "Globe",
+      "description": "Semantic markup, SEO optimization, and web accessibility standards.",
+      "image": "https://cdn.simpleicons.org/html5"
+    },
+    {
+      "name": "CSS3",
+      "category": "frontend",
+      "level": 90,
+      "icon": "Palette",
+      "description": "Advanced responsive design, Flexbox, Grid layouts, and custom keyframe animations.",
+      "image": "https://cdn.simpleicons.org/css3"
+    },
+    {
+      "name": "JavaScript (ES6+)",
+      "category": "frontend",
+      "level": 92,
+      "icon": "Code",
+      "description": "Asynchronous scripting, ES6+ modules, promise chaining, and functional paradigms.",
+      "image": "https://cdn.simpleicons.org/javascript"
+    },
+    {
+      "name": "Bootstrap",
+      "category": "frontend",
+      "level": 88,
+      "icon": "Layers",
+      "description": "Rapid grid systems alignment, utility spacing variables, and component styling overrides.",
+      "image": "https://cdn.simpleicons.org/bootstrap"
+    },
+    {
+      "name": "Tailwind CSS",
+      "category": "frontend",
+      "level": 95,
+      "icon": "Palette",
+      "description": "Utility-first frontend design, layout optimization, theme customizations, and modern web styles.",
+      "image": "https://cdn.simpleicons.org/tailwindcss"
+    },
+    {
+      "name": "Material UI (MUI)",
+      "category": "frontend",
+      "level": 85,
+      "icon": "Layout",
+      "description": "Google Material Design components integration, custom theme providers, and spacing templates.",
+      "image": "https://cdn.simpleicons.org/mui"
+    },
+    {
+      "name": "Ant Design",
+      "category": "frontend",
+      "level": 80,
+      "icon": "Box",
+      "description": "Enterprise-grade React UI components, structured inputs validation, and tables data rendering.",
+      "image": "https://cdn.simpleicons.org/antdesign"
+    },
+    {
+      "name": "Chakra UI",
+      "category": "frontend",
+      "level": 82,
+      "icon": "Sparkles",
+      "description": "Modular, accessible, and themeable React UI library utilizing clean styling primitives.",
+      "image": "https://cdn.simpleicons.org/chakraui"
+    },
+    {
+      "name": "React.js",
+      "category": "frontend",
+      "level": 92,
+      "icon": "Atom",
+      "description": "State hooks lifecycle, virtual DOM performance, optimized list rendering, and custom hooks creation.",
+      "image": "https://cdn.simpleicons.org/react"
+    },
+    {
+      "name": "Next.js",
+      "category": "frontend",
+      "level": 90,
+      "icon": "Cpu",
+      "description": "Next.js App Router architectures, Server-Side Rendering (SSR), Static Site Generation (SSG), and edge API routing.",
+      "image": "https://cdn.simpleicons.org/nextdotjs/white"
+    },
+    {
+      "name": "Vue.js",
+      "category": "frontend",
+      "level": 75,
+      "icon": "Layers",
+      "description": "Reactive data binding directives, components rendering, and basic routing architectures.",
+      "image": "https://cdn.simpleicons.org/vuedotjs"
+    },
+    {
+      "name": "Redux Toolkit",
+      "category": "frontend",
+      "level": 88,
+      "icon": "Layers",
+      "description": "Global state store configurations, slice reducers, async thunk middleware actions, and state persistence.",
+      "image": "https://cdn.simpleicons.org/redux"
+    },
+    {
+      "name": "Context API",
+      "category": "frontend",
+      "level": 90,
+      "icon": "Share2",
+      "description": "Lightweight React state propagation, context provider wrapping, and deep prop-drilling mitigation.",
+      "image": "https://cdn.simpleicons.org/react"
+    },
+    {
+      "name": "Node.js",
+      "category": "backend",
+      "level": 90,
+      "icon": "Server",
+      "description": "Asynchronous event-driven server runtime, filesystem streams manipulation, and npm packages architecture.",
+      "image": "https://cdn.simpleicons.org/nodedotjs"
+    },
+    {
+      "name": "Express.js",
+      "category": "backend",
+      "level": 88,
+      "icon": "Terminal",
+      "description": "RESTful server routing pipelines, request-response handling, middleware validations, and security configs.",
+      "image": "https://cdn.simpleicons.org/express/white"
+    },
+    {
+      "name": "MongoDB",
+      "category": "backend",
+      "level": 88,
+      "icon": "Database",
+      "description": "NoSQL document storage modeling, indexing, aggregation frameworks, and cluster scaling.",
+      "image": "https://cdn.simpleicons.org/mongodb"
+    },
+    {
+      "name": "Firebase",
+      "category": "backend",
+      "level": 80,
+      "icon": "Flame",
+      "description": "BaaS configuration, Firestore document storage, OAuth integrations, and dynamic hosting.",
+      "image": "https://cdn.simpleicons.org/firebase"
+    },
+    {
+      "name": "MySQL",
+      "category": "backend",
+      "level": 85,
+      "icon": "Database",
+      "description": "Relational database schema normalized models, structured SQL queries, table joins, and transactions.",
+      "image": "https://cdn.simpleicons.org/mysql"
+    },
+    {
+      "name": "Mongoose",
+      "category": "backend",
+      "level": 88,
+      "icon": "Link",
+      "description": "MongoDB document object modeling, schema validations, query middleware hooks, and model pre-saves.",
+      "image": "https://cdn.simpleicons.org/mongoose"
+    },
+    {
+      "name": "REST APIs",
+      "category": "backend",
+      "level": 90,
+      "icon": "Share2",
+      "description": "Designing modular HTTP endpoints, schema formatting, middleware protections, and response status configurations.",
+      "image": "https://cdn.simpleicons.org/openapiinitiative"
+    },
+    {
+      "name": "JWT (JSON Web Tokens)",
+      "category": "backend",
+      "level": 88,
+      "icon": "Key",
+      "description": "Cryptographic token session signing, secure client cookie transmission, and role authorization permissions checking.",
+      "image": "https://cdn.simpleicons.org/jsonwebtokens/white"
+    },
+    {
+      "name": "Git",
+      "category": "devops",
+      "level": 90,
+      "icon": "GitBranch",
+      "description": "Distributed version control, repository creation, branching operations, commits tracking, and repository maintenance.",
+      "image": "https://cdn.simpleicons.org/git"
+    },
+    {
+      "name": "GitHub",
+      "category": "devops",
+      "level": 90,
+      "icon": "Github",
+      "description": "Pull request reviews automation, code merge actions, issue management, and git workflow collaborations.",
+      "image": "https://cdn.simpleicons.org/github/white"
+    },
+    {
+      "name": "Vercel",
+      "category": "devops",
+      "level": 90,
+      "icon": "Triangle",
+      "description": "Deploying optimized frontend frameworks, custom serverless operations routing, and edge domain caching.",
+      "image": "https://cdn.simpleicons.org/vercel/white"
+    },
+    {
+      "name": "Netlify",
+      "category": "devops",
+      "level": 85,
+      "icon": "Globe",
+      "description": "Deploying static visual sites, serverless lambda redirects routing, and continuous integration webhooks.",
+      "image": "https://cdn.simpleicons.org/netlify"
+    },
+    {
+      "name": "Render",
+      "category": "devops",
+      "level": 80,
+      "icon": "Server",
+      "description": "Hosting backend Express applications, static web interfaces, database servers setup, and deployment triggers.",
+      "image": "https://cdn.simpleicons.org/render/white"
+    },
+    {
+      "name": "Postman",
+      "category": "tools",
+      "level": 88,
+      "icon": "Send",
+      "description": "HTTP API testing endpoints collection, environment variables setup, and response schema checking.",
+      "image": "https://cdn.simpleicons.org/postman"
+    },
+    {
+      "name": "Figma",
+      "category": "tools",
+      "level": 85,
+      "icon": "PenTool",
+      "description": "Vector graphics component UI layouts prototyping, user flows visual mapping, and layout specifications exporting.",
+      "image": "https://cdn.simpleicons.org/figma"
+    },
+    {
+      "name": "Canva",
+      "category": "tools",
+      "level": 80,
+      "icon": "Palette",
+      "description": "Designing visual graphic banners, custom assets formatting, and social mockups styling.",
+      "image": "https://cdn.simpleicons.org/canva"
+    },
+    {
+      "name": "ChatGPT",
+      "category": "tools",
+      "level": 95,
+      "icon": "MessageSquare",
+      "description": "Prompt engineering strategies, code refactoring review suggestions, and automated mockups seeding.",
+      "image": "https://cdn.simpleicons.org/chatgpt"
+    },
+    {
+      "name": "Gemini AI",
+      "category": "tools",
+      "level": 95,
+      "icon": "Sparkles",
+      "description": "Utilizing Google LLM capabilities to accelerate implementation plans, debugging logic, and data analysis.",
+      "image": "https://cdn.simpleicons.org/googlegemini"
+    },
+    {
+      "name": "Perplexity",
+      "category": "tools",
+      "level": 90,
+      "icon": "Search",
+      "description": "Executing semantic technical codebase research, documentation lookup, and API convention validation.",
+      "image": "https://cdn.simpleicons.org/perplexity/white"
+    },
+    {
+      "name": "Antigravity",
+      "category": "tools",
+      "level": 98,
+      "icon": "Zap",
+      "description": "Pair programming agent assistant designed by Google DeepMind, enabling swift feature implementations.",
+      "image": "https://cdn.simpleicons.org/deepmind/white"
+    },
+    {
+      "name": "Claude AI",
+      "category": "tools",
+      "level": 95,
+      "icon": "Bot",
+      "description": "Leveraging Anthropic LLM platforms to write secure code, optimize databases, and conduct technical research.",
+      "image": "https://cdn.simpleicons.org/claude"
+    }
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "role": "Full Stack Web Developer [Trainee]",
+      "company": "Felix IT System",
+      "location": "Pune, India",
+      "duration": "",
+      "description": [
+        "Completed intensive bootcamp modules covering responsive HTML5/CSS3 page layouts, JavaScript programming, and MySQL database configuration.",
+        "Built and deployed project modules implementing backend MVC controllers in Node.js and Express.",
+        "Integrated asynchronous frontend operations using Axios for seamless CRUD system interactions.",
+        "Practiced code optimization, modular design architecture, and cross-browser visual rendering compatibility."
+      ],
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "MySQL",
+        "Bootstrap"
+      ]
+    },
+    {
+      "id": 2,
+      "role": "Frontend Web Developer [Intern]",
+      "company": "BitBeast Pvt Ltd",
+      "location": "Noida, India (Remote)",
+      "duration": "",
+      "description": [
+        "Collaborated with designers to translate Figma layouts into highly responsive web pages using React.js and CSS.",
+        "Optimized frontend asset loading and refactored stylesheet structures to improve average page rendering speed by 20%.",
+        "Integrated secure RESTful API endpoints for client data collection forms with real-time UI validation feedback.",
+        "Participated in daily agile standups and code review processes to maintain repository clean code standards."
+      ],
+      "tags": [
+        "React.js",
+        "JavaScript",
+        "Tailwind CSS",
+        "REST APIs",
+        "Git",
+        "Webpack"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Sarah Jenkins",
+      "role": "Director of Product",
+      "company": "SaaSify Global",
+      "rating": 5,
+      "feedback": "Working with Montu was a game-changer for our product cycle. He did not just write code; he helped define the architecture, optimize our performance bottlenecks, and delivered the SaaS board ahead of schedule. The user interface looks and feels premium!",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": 2,
+      "name": "David Chen",
+      "role": "Co-Founder & CTO",
+      "company": "Zenith Tech",
+      "rating": 5,
+      "feedback": "Montu has a rare combination of frontend artistic talent and backend architectural skills. He rebuilt our headless checkout flow from scratch and the result is absolutely stellar. Page loads are instantaneous and conversion went up 15%.",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": 3,
+      "name": "Emily Watson",
+      "role": "Engineering Manager",
+      "company": "Innovate Solutions",
+      "rating": 5,
+      "feedback": "Montu is an exceptional team player and a technical powerhouse. He led the transition to Next.js App Router and mentored the whole team throughout the process. His code is clean, robustly tested, and extremely maintainable.",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&auto=format&fit=crop&q=60"
+    }
+  ],
+  "messages": [
+    {
+      "name": "Montu Raja",
+      "email": "vaishnavmontu3@gmail.com",
+      "subject": "testing",
+      "message": "Email Address\nvaishnavmontu3@gmail.com ok",
+      "createdAt": "2026-06-02T08:08:40.413Z",
+      "id": "1780387720432wihp1"
+    },
+    {
+      "name": "Montu Raja",
+      "email": "monturajavaishnav2006@gmail.com",
+      "subject": "testing ",
+      "message": "testing for this contact  box",
+      "createdAt": "2026-06-02T08:15:27.889Z",
+      "id": "1780388127906xsty2"
+    },
+    {
+      "name": "Montu Raja",
+      "email": "monturajavaishnav2006@gmail.com",
+      "subject": "testing ",
+      "message": "testing for this contact  box",
+      "createdAt": "2026-06-02T08:15:38.458Z",
+      "id": "1780388138459m0de0"
+    },
+    {
+      "name": "Testing",
+      "email": "testing@gmail.com",
+      "subject": "testing ",
+      "message": "testing for this project  ",
+      "createdAt": "2026-06-02T08:21:18.341Z",
+      "id": "1780388478364uyaph"
+    }
+  ]
+}
