@@ -54,7 +54,7 @@ export default function DashboardLayout({ children }) {
   }, []);
 
   return (
-    <div className="flex h-screen overflow-hidden bg-slate-950 text-white font-sans antialiased relative">
+    <div className="flex h-screen h-[100dvh] w-screen overflow-hidden bg-slate-950 text-white font-sans antialiased relative">
       <ThreeBg />
       
       {/* Dynamic ambient backgrounds */}

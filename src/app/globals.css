@@ -49,10 +49,15 @@
   --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
 }
 
+html, body {
+  height: 100%;
+  height: 100dvh;
+  overflow: hidden;
+}
+
 body {
   background-color: var(--background-hex);
   color: rgb(var(--foreground));
-  overflow-x: hidden;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
